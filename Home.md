@@ -1,6 +1,6 @@
 Welcome to the BioinfoClass_2023 wiki!
 
- - Nossa primeira abordará tópicos introdutórios à programação:
+ - Nossa primeira aula abordará tópicos introdutórios à programação:
     -  "O que é linguagem de programação?"
     -  "As variadas linguagens de programação"
     -  "Dowload e instalação do programa R e RStudio"
