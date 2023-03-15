@@ -11,7 +11,7 @@ Welcome to the BioinfoClass_2023 wiki!
              _Data Frame_; 
              Introdução pacote _ggplot2_."
 
-   -> Acontecerá no dia 21/03 às 10 h, horário de Brasília.
+   -> Acontecerá no dia 23/03 às 10 h, horário de Brasília.
 
     Seeya!!!
   
